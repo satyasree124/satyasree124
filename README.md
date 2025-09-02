@@ -23,15 +23,13 @@ Here are some of my featured projects:
   Predicting diabetes using machine learning algorithms with Random Forest Classifier.  
 
 - 🕺 [**Human Action Detection**](https://github.com/satyasree124/human-action-detection)  
-  AI/ML project for classifying human actions using sensor/vision data and Random Forest.  
+  AI/ML project for classifying human actions using sensor/vision data and Random Forest.
+
+- 🚴 [**Bike Sharing Prediction**](https://github.com/satyasree124/bike-sharing-prediction)  
+  Machine Learning project to predict bike rental demand based on environmental and seasonal factors.  
+
 
 *(More projects coming soon...)*  
-
----
-
-## 📊 GitHub Stats
-![Satya's GitHub stats](https://github-readme-stats.vercel.app/api?username=satyasree124&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=satyasree124&layout=compact&theme=tokyonight)  
 
 ---
 
