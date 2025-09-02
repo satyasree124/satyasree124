@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hi, I'm Satya  
 
-<!--
-**satyasree124/satyasree124** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student | 💻 Full Stack Development Enthusiast | 🤖 AI & Machine Learning Explorer  
 
-Here are some ideas to get you started:
+I’m passionate about building **real-world projects** and applying my knowledge in **AI, ML, and Web Development** to solve problems.  
+Currently focusing on **Full Stack Development** and improving my coding skills for placements.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔥 Skills & Interests
+- **Programming:** Python, Java, C  
+- **Web Development:** HTML, CSS, JavaScript  
+- **Databases:** MySQL, DBMS  
+- **AI/ML:** Machine Learning Models, Data Preprocessing, Model Evaluation  
+- **Tools:** Git, GitHub, Jupyter Notebook  
+
+---
+
+## 🚀 Projects
+Here are some of my featured projects:  
+
+- 🩺 [**Diabetes Prediction**](https://github.com/satyasree124/diabetes-prediction)  
+  Predicting diabetes using machine learning algorithms with Random Forest Classifier.  
+
+- 🕺 [**Human Action Detection**](https://github.com/satyasree124/human-action-detection)  
+  AI/ML project for classifying human actions using sensor/vision data and Random Forest.  
+
+*(More projects coming soon...)*  
+
+---
+
+## 📊 GitHub Stats
+![Satya's GitHub stats](https://github-readme-stats.vercel.app/api?username=satyasree124&show_icons=true&theme=tokyonight)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=satyasree124&layout=compact&theme=tokyonight)  
+
+---
+
+## 📫 Connect With Me
+- 📧 Email: simhadrisatyasree@gmail.com
+- 💼 LinkedIn:https://www.linkedin.com/in/satya-simhadri-444149295/ 
+- 🌐 Portfolio (coming soon)  
+
+---
+
+✨ *"Code, Learn, Build, Repeat!"* ✨
